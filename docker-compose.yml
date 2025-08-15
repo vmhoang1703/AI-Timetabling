@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  web:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_BASE_URL=$VITE_API_BASE_URL
+        - VITE_API_TOKEN=$VITE_API_TOKEN
+        - VITE_API_TIMEOUT=$VITE_API_TIMEOUT
+        - VITE_APP_NAME=$VITE_APP_NAME
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped

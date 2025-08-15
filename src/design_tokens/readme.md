@@ -1,0 +1,3 @@
+```
+node ./scripts/convert.js
+```

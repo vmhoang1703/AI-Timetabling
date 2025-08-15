@@ -1,0 +1,55 @@
+# AI Timetabling Project Rules
+
+## Project Patterns
+
+- Use functional components with TypeScript for all React components
+- Follow Atomic Design methodology for component organization
+- Prefer named exports over default exports
+- Use Zustand for global state management
+- Use React Query for server state management
+- Implement mobile-first responsive design
+- Use Tailwind CSS for styling with minimal custom CSS
+
+## Code Style
+
+- Use TypeScript for type safety
+- Follow ESLint and Biome rules for consistent code style
+- Use meaningful variable and function names
+- Break complex components into smaller, more manageable pieces
+- Include JSDoc comments for complex functions
+- Keep components focused on a single responsibility
+
+## File Structure
+
+- Group related components in subdirectories
+- Organize styles alongside components
+- Keep utility functions in the lib directory
+- Place page components in the pages directory
+- Store global state in the store directory
+
+## Naming Conventions
+
+- PascalCase for component files and component names
+- camelCase for utility functions, hooks, and variables
+- kebab-case for CSS class names when not using Tailwind
+- snake_case for constants
+
+## Testing
+
+- Write tests for critical functionality
+- Use React Testing Library for component tests
+- Use Vitest as the test runner
+
+## Git Workflow
+
+- Use descriptive commit messages
+- Keep pull requests focused on a single feature or fix
+- Use feature branches for development
+- Run tests before committing
+
+## Documentation
+
+- Maintain up-to-date Memory Bank files
+- Document complex algorithms and business logic
+- Add comments for non-obvious code
+- Update README.md with new features and changes

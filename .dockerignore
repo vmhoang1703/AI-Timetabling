@@ -1,0 +1,54 @@
+# Dependency directories
+node_modules/
+node_modules.nosync/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Version control
+.git/
+.gitignore
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+test/
+
+# Miscellaneous
+.DS_Store
+Thumbs.db
+
+# Husky and git hooks
+.husky/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Caching
+.cache/
+.pnpm-cache/
+
+# TypeScript build info
+*.tsbuildinfo 

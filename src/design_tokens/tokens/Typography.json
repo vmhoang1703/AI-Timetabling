@@ -1,0 +1,1292 @@
+{
+  "fileName": "Design System (shadcn)",
+  "textStyles": [
+    {
+      "name": "Text-xs/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xs/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xs/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xs/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xs/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xs/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xs/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xs/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xs/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-sm/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-sm/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-sm/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-sm/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-sm/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-sm/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-sm/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-sm/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-sm/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-base/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-base/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-base/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-base/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-base/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-base/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-base/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-base/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-base/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-lg/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-lg/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-lg/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-lg/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-lg/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-lg/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-lg/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-lg/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-lg/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xl/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 20,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xl/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 20,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xl/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 20,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xl/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 20,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xl/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 20,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xl/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 20,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xl/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 20,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xl/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 20,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-xl/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 20,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-2xl/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-2xl/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-2xl/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-2xl/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-2xl/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-2xl/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-2xl/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-2xl/Extra Light",
+      "fontFamily": "Geist Mono",
+      "fontWeight": "ExtraLight",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-2xl/Thin",
+      "fontFamily": "Geist Mono",
+      "fontWeight": "Thin",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-3xl/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 30,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-3xl/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 30,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-3xl/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 30,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-3xl/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 30,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-3xl/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 30,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-3xl/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 30,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-3xl/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 30,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-3xl/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 30,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-3xl/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 30,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-4xl/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 36,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-4xl/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 36,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-4xl/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 36,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-4xl/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 36,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-4xl/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 36,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-4xl/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 36,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-4xl/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 36,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-4xl/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 36,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-4xl/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 36,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-5xl/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 48,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-5xl/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 48,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-5xl/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 48,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-5xl/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 48,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-5xl/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 48,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-5xl/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 48,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-5xl/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 48,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-5xl/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 48,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-5xl/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 48,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-6xl/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 60,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-6xl/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 60,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-6xl/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 60,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-6xl/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 60,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-6xl/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 60,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-6xl/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 60,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-6xl/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 60,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-6xl/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 60,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-6xl/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 60,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-7xl/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 72,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-7xl/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 72,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-7xl/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 72,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-7xl/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 72,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-7xl/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 72,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-7xl/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 72,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-7xl/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 72,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-7xl/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 72,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-7xl/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 72,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-8xl/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 96,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-8xl/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 96,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-8xl/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 96,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-8xl/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 96,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-8xl/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 96,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-8xl/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 96,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-8xl/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 96,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-8xl/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 96,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-8xl/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 96,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-9xl/Black",
+      "fontFamily": "Geist",
+      "fontWeight": "Black",
+      "fontSize": 128,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-9xl/Extra Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraBold",
+      "fontSize": 128,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-9xl/Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "Bold",
+      "fontSize": 128,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-9xl/Semi Bold",
+      "fontFamily": "Geist",
+      "fontWeight": "SemiBold",
+      "fontSize": 128,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-9xl/Medium",
+      "fontFamily": "Geist",
+      "fontWeight": "Medium",
+      "fontSize": 128,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-9xl/Regular",
+      "fontFamily": "Geist",
+      "fontWeight": "Regular",
+      "fontSize": 128,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-9xl/Light",
+      "fontFamily": "Geist",
+      "fontWeight": "Light",
+      "fontSize": 128,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-9xl/Extra Light",
+      "fontFamily": "Geist",
+      "fontWeight": "ExtraLight",
+      "fontSize": 128,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Text-9xl/Thin",
+      "fontFamily": "Geist",
+      "fontWeight": "Thin",
+      "fontSize": 128,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    }
+  ]
+}
